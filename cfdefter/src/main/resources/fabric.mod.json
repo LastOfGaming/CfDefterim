@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cfdefter",
+  "version": "${version}",
+  "name": "CF Defteri",
+  "description": "Coinflip sonuçlarını sohbetten okuyup kâr/zarar, seri ve zarar sınırı uyarısı gösterir. Sadece sende çalışır.",
+  "authors": ["cfdefter"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["tr.cfdefter.CfDefter"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
